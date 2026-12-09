@@ -1,0 +1,141 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px;
+    color: white;
+    background-color: #452C24;
+    padding: 0px 30px;
+    
+}
+
+body {
+    margin: 0px;
+}
+
+.gap-menu {
+    display: flex;
+    gap: 24px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+}
+
+footer {
+    background-color: #452C24;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+
+button {
+    background-color: #d8640bf5;
+    color: white;
+    font-weight: bold;
+    border: 0px;
+    border-radius: 2px;
+    padding: 5px;
+    width: 160px;
+    margin-left: 0px;
+    font-size: 16px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-marginleft {
+    margin-left: 0px;
+}
+
+h1 {
+    font-weight: bolder;
+    color: #3E2720;
+}
+
+.text-marron {
+
+    color: #3e2020;
+}
+
+.negrito {
+    font-weight: bold;
+}
+
+.laranja {
+    background-color: #A65E3B;
+}
+
+.text-white {
+    color: white;
+    
+}
+
+.fundo-claro {
+    background-color: #F2D8C4;
+    padding: 1px;
+}
+
+.img-right {
+    text-align: right;
+}
+
+.top-text {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 60px;
+  gap: 32px;
+}
+
+.top-imagem img {
+  width: 420px;
+  border-radius: 12px;
+}
+
+.text-tamanho {
+    font-size: 56px;
+    line-height: 1.1;
+    margin-bottom: 12px;
+}
+
+.top-text p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.cafedavila {
+    font-size: 25px;
+}
+
+.fundobege {
+    background-color: #FAF6F3;
+}
+
+.endereco {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    font-size: large;
+}
+
+.sobrenos {
+    font-size: 36px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.fundo-claro p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.destaques-casa {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.text-marginleft p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #3e2020;
+}
