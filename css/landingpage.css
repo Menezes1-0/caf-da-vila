@@ -10,12 +10,13 @@ header {
 }
 
 body {
+    font-family: Arial, Helvetica, sans-serif;
     margin: 0px;
 }
 
 .gap-menu {
     display: flex;
-    gap: 24px;
+    gap: 50px;
     font-size: 18px;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 400;
@@ -27,20 +28,20 @@ footer {
     text-align: center;
     padding: 15px;
     font-family: Arial, Helvetica, sans-serif;
-    font-weight: 600;
+    font-weight: 200;
 }
 
 
 button {
-    background-color: #d8640bf5;
+    background-color: #964720;
     color: white;
-    font-weight: bold;
+    font-weight: 550;
     border: 0px;
-    border-radius: 2px;
-    padding: 5px;
-    width: 160px;
+    border-radius: 4px;
+    padding: 8px;
+    width: 190px;
     margin-left: 0px;
-    font-size: 16px;
+    font-size: 18px;
 }
 
 .text-center {
@@ -57,7 +58,8 @@ h1 {
 }
 
 .text-marron {
-
+        margin-top: 4px;
+    margin-left: 10px;
     color: #3e2020;
 }
 
@@ -66,6 +68,7 @@ h1 {
 }
 
 .laranja {
+    padding: 10px;
     background-color: #A65E3B;
 }
 
@@ -75,7 +78,7 @@ h1 {
 }
 
 .fundo-claro {
-    background-color: #F2D8C4;
+    background-color: #EBC8A4;
     padding: 1px;
 }
 
@@ -92,7 +95,7 @@ h1 {
 }
 
 .top-imagem img {
-  width: 420px;
+  width: 450px;
   border-radius: 12px;
 }
 
@@ -108,6 +111,9 @@ h1 {
 }
 
 .cafedavila {
+    margin-top: 12px;
+    margin-bottom: 12px;
+    font-family: 'Times New Roman', Times, serif;
     font-size: 25px;
 }
 
@@ -119,10 +125,13 @@ h1 {
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 500;
     font-size: large;
+    margin: 4px;
 }
 
 .sobrenos {
-    font-size: 36px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    font-size: xxx-large;
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
@@ -138,4 +147,61 @@ h1 {
 .text-marginleft p {
     font-family: Arial, Helvetica, sans-serif;
     color: #3e2020;
+}
+
+.fundo-clarobaixo {
+    background-color: #FAF6F3;
+
+}
+
+.card-column {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+
+.card-tamanho {
+    width: 250px;
+        border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+
+.card-border img {
+    border-radius: 12px;
+}
+
+.text-visit {
+    font-family: initial;
+    margin-top: 4px;
+    margin-bottom: 9px;
+    font-size: 1.7em;
+}
+
+.alinhar-legend {
+    color: #261309;
+    margin-top: 4px;
+    margin-left: 10px;
+}
+
+.text-font {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.alinhamento-descr {
+    margin-top: -15px;
+    margin-left: 10px;
+    color: #261309;
+}
+
+.balao {
+    border: 1px rgb(230, 218, 218) solid;
+    border-radius: 20px;
+    background-color: white;
 }
