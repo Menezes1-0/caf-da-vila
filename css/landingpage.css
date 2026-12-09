@@ -168,13 +168,14 @@ h1 {
 
 .card-tamanho {
     width: 250px;
-        border-top-left-radius: 12px;
+    border-top-left-radius: 12px;
     border-top-right-radius: 12px;
 }
 
 
 .card-border img {
-    border-radius: 12px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
 }
 
 .text-visit {
