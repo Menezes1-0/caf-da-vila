@@ -141,7 +141,8 @@ h1 {
 }
 
 .destaques-casa {
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: x-large;
 }
 
 .text-marginleft p {
@@ -162,12 +163,11 @@ h1 {
 
 .cards {
     display: flex;
-    justify-content: space-around;
-    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
 }
 
 .card-tamanho {
-    width: 250px;
     border-top-left-radius: 12px;
     border-top-right-radius: 12px;
 }
@@ -186,7 +186,9 @@ h1 {
 }
 
 .alinhar-legend {
+    font-family: 'Times New Roman', Times, serif;
     color: #261309;
+    font-size: x-large;
     margin-top: 4px;
     margin-left: 10px;
 }
