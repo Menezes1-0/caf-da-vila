@@ -5,8 +5,8 @@
 // Variáveis guardam informações.
 const nome = "Antonny"; // string: texto
 let idade = 19; // number: número
-const estudante = false; 
-const endereco = null;
+const estudante = false; // boolean: verdadeiro ou falso
+const endereco = null; // null: ausência intencional de valor
 
 console.log(nome);
 
